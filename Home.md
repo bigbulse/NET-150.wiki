@@ -1,1 +1,1 @@
-Welcome to the NET-150 wiki!
+Welcome to Blaise Notter's Tech Journal!
