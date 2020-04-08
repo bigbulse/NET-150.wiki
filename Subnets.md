@@ -4,6 +4,6 @@ Then determine the IP addresses based on the subnet masks.
 
 For example, a /24 network has the mask of 255.255.255.0. This translates to 11111111.11111111.11111111.00000000 in binary.
 
-Let's say we're assigned the Ip address 192.168.10.0/24
+Let's say we're assigned the IP address 192.168.10.0/24
 
-The network for this Ip is 192.168.10.0 The broadcast would be 192.168.10.255 or all bits turned on. The first usable IP would be 192.168.10.1 and the last usable Ip would be 192.168.10.254. 
+The network for this IP is 192.168.10.0 The broadcast would be 192.168.10.255 or all bits turned on. The first usable IP would be 192.168.10.1 and the last usable IP would be 192.168.10.254. 
