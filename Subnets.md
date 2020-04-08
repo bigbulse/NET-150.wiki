@@ -1,0 +1,2 @@
+Determine how many subnets you need. 
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.nhgeorgia.com%2Fblog%2Fthe-art-of-the-subnet-cheat-sheet&psig=AOvVaw1nIqUAz9HYIc8WWYDPJ3BL&ust=1586452787695000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCjwKir2egCFQAAAAAdAAAAABAD)
