@@ -8,5 +8,7 @@
 
 **Physical Layer**
 > Bits
+
 > Cables, Hubs, Repeaters, Fibers
+
 > IEEE 802.ll
