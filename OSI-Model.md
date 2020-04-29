@@ -28,28 +28,28 @@
 
 > IP, ICMP, ARP
 
-**Transport Layer**
+**Transport Layer**:Segmentantion, Error and Flow Control, Connection-oriented and Connectionless Transmission
 >Segment
 
 >Gateway, Firewall
 
->TCP, UDP, SCTP
+>TCP, UDP
 
-**Session Layer**
+**Session Layer**: Session management, Authentication, Authorization
 >Data/Message
 
 >Firewall
 
 >PAP, RPC
 
-**Presentation Layer**
+**Presentation Layer**: Converts information into Binary, compresses data, Encryption/Decryption 
 >Data/Message
 
 >Firewall
 
 >MIME, SSL
 
-**Application Layer**
+**Application Layer**: Network Applications
 >Data/Message
 
 >Firewalls, Gateways, PC, Phones
