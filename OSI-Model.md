@@ -28,7 +28,7 @@
 
 > IP, ICMP, ARP
 
-**Transport Layer**:Segmentantion, Error and Flow Control, Connection-oriented and Connectionless Transmission
+**Transport Layer**: Segmentantion, Error and Flow Control, Connection-oriented and Connectionless Transmission
 >Segment
 
 >Gateway, Firewall
