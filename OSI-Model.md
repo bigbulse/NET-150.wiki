@@ -12,3 +12,46 @@
 > Cables, Hubs, Repeaters, Fibers
 
 > IEEE 802.ll
+
+
+**Data Link Layer**
+> Frame
+
+> Bridge, NIC, Layer 2-switch
+
+> IEEE 802.3, CSMA, HDLC, IEE 802.5
+
+**Network Layer**
+> Packet Data
+
+>Routers, Layer 3 switch
+
+> IP, ICMP, ARP
+
+**Transport Layer**
+>Segment
+
+>Gateway, Firewall
+
+>TCP, UDP, SCTP
+
+**Session Layer**
+>Data/Message
+
+>Firewall
+
+>PAP, RPC
+
+**Presentation Layer**
+>Data/Message
+
+>Firewall
+
+>MIME, SSL
+
+**Application Layer**
+>Data/Message
+
+>Firewalls, Gateways, PC, Phones
+
+>DNS, HTTP, FTP, DHCP, Telnet, SMTP
