@@ -6,7 +6,7 @@
 6. Presentation layer
 7. Application Layer
 
-**Physical Layer**
+**Physical Layer**: Physical Connections
 > Bits
 
 > Cables, Hubs, Repeaters, Fibers
@@ -14,21 +14,21 @@
 > IEEE 802.ll
 
 
-**Data Link Layer**
+**Data Link Layer**: Controls how data is sent and received 
 > Frame
 
 > Bridge, NIC, Layer 2-switch
 
 > IEEE 802.3, CSMA, HDLC, IEE 802.5
 
-**Network Layer**
-> Packet Data
+**Network Layer**: Routing
+> Packet, Data
 
 >Routers, Layer 3 switch
 
 > IP, ICMP, ARP
 
-**Transport Layer**: Segmentantion, Error and Flow Control, Connection-oriented and Connectionless Transmission
+**Transport Layer**: Segmentantion, Error and Flow Control, Connection and Connectionless Transmission
 >Segment
 
 >Gateway, Firewall
